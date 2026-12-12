@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "meetingcost"
+version = "1.0.0"
+description = "Measure calendar load from an .ics export: meeting hours, focus time, unbroken blocks and cost"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Yogesh Ramasubbu" }]
+keywords = ["calendar", "ics", "meetings", "productivity", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+]
+dependencies = []
+
+[project.scripts]
+meetingcost = "meetingcost.cli:main"
+
+[tool.setuptools]
+packages = ["meetingcost"]
