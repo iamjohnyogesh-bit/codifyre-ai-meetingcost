@@ -1,0 +1,11 @@
+# meetingcost has no third-party dependencies.
+#
+# It runs on the Python 3.9+ standard library alone, so this file is
+# intentionally empty apart from these notes. Install nothing:
+#
+#     python -m meetingcost examples/week.ics --from 2026-12-07 --to 2026-12-13
+#
+# If you prefer a console script, install the project itself:
+#
+#     pip install -e .
+#     meetingcost examples/week.ics --rate 2500 --out report.html
