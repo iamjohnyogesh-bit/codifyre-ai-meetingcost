@@ -84,7 +84,7 @@ Notes
 `--out report.html` writes one self-contained file: summary cards (meetings, time
 in meetings, load, focus time left, longest block, cost), a day-by-day table with
 bars coloured by how full the day is, a "where the time went" table, and notes for
-the week. Dark by default, with a light toggle remembered in `localStorage`
+the week. Light by default, with a dark toggle remembered in `localStorage`
 inside a `try/catch`. No CDN, no fonts, no build step, so it opens offline and
 survives being emailed.
 

@@ -62,7 +62,7 @@ class ReportTests(unittest.TestCase):
         page = build_report(self.analysis)
         self.assertIn('id="theme-toggle"', page)
         self.assertIn("localStorage", page)
-        self.assertIn("try {", page)
+        self.assertIn("try{", page)
         self.assertNotIn('<body class="light"', page)
 
     def test_html_has_no_external_assets(self):
